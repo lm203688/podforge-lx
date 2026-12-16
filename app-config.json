@@ -19,7 +19,10 @@
           "keyPath": "id",
           "autoIncrement": true,
           "indexes": [
-            { "name": "name", "keyPath": "name" }
+            {
+              "name": "name",
+              "keyPath": "name"
+            }
           ]
         },
         {
@@ -27,8 +30,14 @@
           "keyPath": "id",
           "autoIncrement": true,
           "indexes": [
-            { "name": "showId", "keyPath": "showId" },
-            { "name": "order", "keyPath": "order" }
+            {
+              "name": "showId",
+              "keyPath": "showId"
+            },
+            {
+              "name": "order",
+              "keyPath": "order"
+            }
           ]
         }
       ]
@@ -36,9 +45,21 @@
     "settings": {
       "storageKey": "podforge_ai_key",
       "providers": [
-        { "id": "gemini", "label": "Gemini", "supported": true },
-        { "id": "openai", "label": "OpenAI", "supported": false },
-        { "id": "anthropic", "label": "Anthropic", "supported": false }
+        {
+          "id": "gemini",
+          "label": "Gemini",
+          "supported": true
+        },
+        {
+          "id": "openai",
+          "label": "OpenAI",
+          "supported": false
+        },
+        {
+          "id": "anthropic",
+          "label": "Anthropic",
+          "supported": false
+        }
       ]
     },
     "limit": {
@@ -50,19 +71,46 @@
     }
   },
   "ai": {
-    "required": ["segments"],
+    "required": [
+      "segments"
+    ],
     "prompt": "You are a podcast script assistant. Based on the show details below, draft a beat sheet for one episode: an ordered list of segments, each with a title, minutes, talking points and a short draft line to say. Keep the total close to the target length. Use only the details provided; do not invent facts, guests or brands, and do not claim any hosting, distribution or monetization service. Respond with JSON only: {\"segments\":[{\"title\":\"segment title\",\"minutes\":5,\"bullets\":[\"talking point\"],\"draft\":\"one draft sentence\"}]}. Return JSON only.",
     "mock": {
       "segments": [
-        { "title": "Cold open", "minutes": 1, "bullets": ["hook", "what the episode is about"], "draft": "Welcome back, here is what we get into today." },
-        { "title": "Main topic", "minutes": 12, "bullets": ["the question", "two angles", "one example"], "draft": "Let us start with the question behind today's topic." },
-        { "title": "Wrap", "minutes": 2, "bullets": ["summary", "what is next"], "draft": "That is the short version - here is what to take from it." }
+        {
+          "title": "Cold open",
+          "minutes": 1,
+          "bullets": [
+            "hook",
+            "what the episode is about"
+          ],
+          "draft": "Welcome back, here is what we get into today."
+        },
+        {
+          "title": "Main topic",
+          "minutes": 12,
+          "bullets": [
+            "the question",
+            "two angles",
+            "one example"
+          ],
+          "draft": "Let us start with the question behind today's topic."
+        },
+        {
+          "title": "Wrap",
+          "minutes": 2,
+          "bullets": [
+            "summary",
+            "what is next"
+          ],
+          "draft": "That is the short version - here is what to take from it."
+        }
       ]
     }
   },
   "vendorFsrs": false,
   "vendorPdfjs": false,
-  "buyoutLink": "",
+  "buyoutLink": "https://snapmark-t3-checkout.pages.dev/?priceId=pri_01m9yqfcjx1x8pws4njbhxseb6",
   "proKey": "podforge",
   "proPrice": "12.99",
   "about": {
