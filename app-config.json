@@ -110,7 +110,7 @@
   },
   "vendorFsrs": false,
   "vendorPdfjs": false,
-  "buyoutLink": "https://snapmark-t3-checkout.pages.dev/?priceId=pri_01m9yqfcjx1x8pws4njbhxseb6",
+  "buyoutLink": "https://snapmark-t3-checkout.pages.dev/?priceId=pri_01m9yqfcjx1x8pws4njbhxseb6&product=podforge",
   "proKey": "podforge",
   "proPrice": "12.99",
   "about": {
